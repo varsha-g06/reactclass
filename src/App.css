@@ -1,0 +1,37 @@
+
+.task-detail{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+    gap: 15px;
+}
+.task{
+    background-color: beige;
+    color: maroon;
+    height: 50px;
+    align-items: center;
+    border-radius: 10px;
+    padding: 10px;
+    border: 2px dotted white;
+    padding-top: 25px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding-bottom: 25px;
+    
+}
+.navbar{
+    list-style: none;
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: row;
+    border-radius: 20%;
+    /* cursor: pointer; */
+    li{
+        margin: 10px;
+        padding: 5px;
+    }
+    li:hover{
+       border-bottom: 2px solid grey;
+       cursor: pointer;
+    }
+}
